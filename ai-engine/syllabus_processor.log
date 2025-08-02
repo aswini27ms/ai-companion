@@ -1,0 +1,206 @@
+2025-08-02 14:58:54,638 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8000
+ * Running on http://172.16.162.237:8000
+2025-08-02 14:58:54,639 - INFO - [33mPress CTRL+C to quit[0m
+2025-08-02 15:01:57,639 - INFO - Incoming request: POST /extract-topics
+2025-08-02 15:01:59,742 - INFO - Response status: 200
+2025-08-02 15:01:59,743 - INFO - 127.0.0.1 - - [02/Aug/2025 15:01:59] "POST /extract-topics HTTP/1.1" 200 -
+2025-08-02 15:01:59,749 - INFO - Incoming request: POST /generate-questions
+2025-08-02 15:02:00,170 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-08-02 15:02:00,171 - ERROR - Error generating questions for python programming: Error code: 400 - {'error': {'message': 'The model `mixtral-8x7b-32768` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+2025-08-02 15:02:00,216 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-08-02 15:02:00,216 - ERROR - Error generating questions for python programming students: Error code: 400 - {'error': {'message': 'The model `mixtral-8x7b-32768` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+2025-08-02 15:02:00,261 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-08-02 15:02:00,262 - ERROR - Error generating questions for programming using python: Error code: 400 - {'error': {'message': 'The model `mixtral-8x7b-32768` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+2025-08-02 15:02:00,310 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-08-02 15:02:00,311 - ERROR - Error generating questions for python programming language: Error code: 400 - {'error': {'message': 'The model `mixtral-8x7b-32768` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+2025-08-02 15:02:00,353 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-08-02 15:02:00,354 - ERROR - Error generating questions for concepts python: Error code: 400 - {'error': {'message': 'The model `mixtral-8x7b-32768` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+2025-08-02 15:02:00,397 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-08-02 15:02:00,398 - ERROR - Error generating questions for python practical programming: Error code: 400 - {'error': {'message': 'The model `mixtral-8x7b-32768` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+2025-08-02 15:02:00,436 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-08-02 15:02:00,437 - ERROR - Error generating questions for python programs: Error code: 400 - {'error': {'message': 'The model `mixtral-8x7b-32768` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+2025-08-02 15:02:00,476 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-08-02 15:02:00,476 - ERROR - Error generating questions for implement python: Error code: 400 - {'error': {'message': 'The model `mixtral-8x7b-32768` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+2025-08-02 15:02:00,517 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-08-02 15:02:00,517 - ERROR - Error generating questions for python learn use: Error code: 400 - {'error': {'message': 'The model `mixtral-8x7b-32768` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+2025-08-02 15:02:00,556 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-08-02 15:02:00,557 - ERROR - Error generating questions for programming constructs python: Error code: 400 - {'error': {'message': 'The model `mixtral-8x7b-32768` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+2025-08-02 15:02:00,557 - INFO - Response status: 200
+2025-08-02 15:02:00,558 - INFO - 127.0.0.1 - - [02/Aug/2025 15:02:00] "POST /generate-questions HTTP/1.1" 200 -
+2025-08-02 15:03:53,983 - INFO - Incoming request: POST /extract-topics
+2025-08-02 15:03:56,006 - INFO - Response status: 200
+2025-08-02 15:03:56,007 - INFO - 127.0.0.1 - - [02/Aug/2025 15:03:56] "POST /extract-topics HTTP/1.1" 200 -
+2025-08-02 15:03:56,014 - INFO - Incoming request: POST /generate-questions
+2025-08-02 15:03:56,154 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-08-02 15:03:56,155 - ERROR - Error generating questions for python programming: Error code: 400 - {'error': {'message': 'The model `mixtral-8x7b-32768` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+2025-08-02 15:03:56,198 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-08-02 15:03:56,199 - ERROR - Error generating questions for python programming students: Error code: 400 - {'error': {'message': 'The model `mixtral-8x7b-32768` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+2025-08-02 15:03:56,241 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-08-02 15:03:56,241 - ERROR - Error generating questions for programming using python: Error code: 400 - {'error': {'message': 'The model `mixtral-8x7b-32768` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+2025-08-02 15:03:56,401 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-08-02 15:03:56,402 - ERROR - Error generating questions for python programming language: Error code: 400 - {'error': {'message': 'The model `mixtral-8x7b-32768` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+2025-08-02 15:03:56,445 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-08-02 15:03:56,446 - ERROR - Error generating questions for concepts python: Error code: 400 - {'error': {'message': 'The model `mixtral-8x7b-32768` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+2025-08-02 15:03:56,491 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-08-02 15:03:56,492 - ERROR - Error generating questions for python practical programming: Error code: 400 - {'error': {'message': 'The model `mixtral-8x7b-32768` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+2025-08-02 15:03:56,566 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-08-02 15:03:56,566 - ERROR - Error generating questions for python programs: Error code: 400 - {'error': {'message': 'The model `mixtral-8x7b-32768` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+2025-08-02 15:03:56,649 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-08-02 15:03:56,650 - ERROR - Error generating questions for implement python: Error code: 400 - {'error': {'message': 'The model `mixtral-8x7b-32768` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+2025-08-02 15:03:56,710 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-08-02 15:03:56,712 - ERROR - Error generating questions for python learn use: Error code: 400 - {'error': {'message': 'The model `mixtral-8x7b-32768` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+2025-08-02 15:03:56,755 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-08-02 15:03:56,756 - ERROR - Error generating questions for programming constructs python: Error code: 400 - {'error': {'message': 'The model `mixtral-8x7b-32768` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+2025-08-02 15:03:56,757 - INFO - Response status: 200
+2025-08-02 15:03:56,758 - INFO - 127.0.0.1 - - [02/Aug/2025 15:03:56] "POST /generate-questions HTTP/1.1" 200 -
+2025-08-02 15:07:30,033 - INFO - Incoming request: POST /extract-topics
+2025-08-02 15:07:32,108 - INFO - Response status: 200
+2025-08-02 15:07:32,109 - INFO - 127.0.0.1 - - [02/Aug/2025 15:07:32] "POST /extract-topics HTTP/1.1" 200 -
+2025-08-02 15:07:32,113 - INFO - Incoming request: POST /generate-questions
+2025-08-02 15:07:32,279 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-08-02 15:07:32,280 - ERROR - Error generating questions for python programming: Error code: 400 - {'error': {'message': 'The model `mixtral-8x7b-32768` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+2025-08-02 15:07:32,328 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-08-02 15:07:32,328 - ERROR - Error generating questions for python programming students: Error code: 400 - {'error': {'message': 'The model `mixtral-8x7b-32768` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+2025-08-02 15:07:32,373 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-08-02 15:07:32,374 - ERROR - Error generating questions for programming using python: Error code: 400 - {'error': {'message': 'The model `mixtral-8x7b-32768` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+2025-08-02 15:07:32,416 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-08-02 15:07:32,417 - ERROR - Error generating questions for python programming language: Error code: 400 - {'error': {'message': 'The model `mixtral-8x7b-32768` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+2025-08-02 15:07:32,464 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-08-02 15:07:32,465 - ERROR - Error generating questions for concepts python: Error code: 400 - {'error': {'message': 'The model `mixtral-8x7b-32768` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+2025-08-02 15:07:32,518 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-08-02 15:07:32,519 - ERROR - Error generating questions for python practical programming: Error code: 400 - {'error': {'message': 'The model `mixtral-8x7b-32768` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+2025-08-02 15:07:32,565 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-08-02 15:07:32,566 - ERROR - Error generating questions for python programs: Error code: 400 - {'error': {'message': 'The model `mixtral-8x7b-32768` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+2025-08-02 15:07:32,611 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-08-02 15:07:32,612 - ERROR - Error generating questions for implement python: Error code: 400 - {'error': {'message': 'The model `mixtral-8x7b-32768` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+2025-08-02 15:07:32,655 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-08-02 15:07:32,655 - ERROR - Error generating questions for python learn use: Error code: 400 - {'error': {'message': 'The model `mixtral-8x7b-32768` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+2025-08-02 15:07:32,706 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-08-02 15:07:32,707 - ERROR - Error generating questions for programming constructs python: Error code: 400 - {'error': {'message': 'The model `mixtral-8x7b-32768` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+2025-08-02 15:07:32,707 - INFO - Response status: 200
+2025-08-02 15:07:32,707 - INFO - 127.0.0.1 - - [02/Aug/2025 15:07:32] "POST /generate-questions HTTP/1.1" 200 -
+2025-08-02 15:22:14,032 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8000
+ * Running on http://172.16.162.237:8000
+2025-08-02 15:22:14,032 - INFO - [33mPress CTRL+C to quit[0m
+2025-08-02 15:24:55,808 - INFO - Incoming request: POST /extract-topics
+2025-08-02 15:24:57,933 - INFO - Response status: 200
+2025-08-02 15:24:57,933 - INFO - 127.0.0.1 - - [02/Aug/2025 15:24:57] "POST /extract-topics HTTP/1.1" 200 -
+2025-08-02 15:24:57,940 - INFO - Incoming request: POST /generate-questions
+2025-08-02 15:24:59,179 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-02 15:25:00,412 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-02 15:25:01,452 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-02 15:25:02,715 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-02 15:25:04,005 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-02 15:25:04,943 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-02 15:25:06,025 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-02 15:25:06,989 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-02 15:25:07,923 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-02 15:25:08,882 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-02 15:25:08,883 - INFO - Response status: 200
+2025-08-02 15:25:08,884 - INFO - 127.0.0.1 - - [02/Aug/2025 15:25:08] "POST /generate-questions HTTP/1.1" 200 -
+2025-08-02 18:16:34,718 - INFO - Incoming request: POST /extract-topics
+2025-08-02 18:16:36,886 - INFO - Response status: 200
+2025-08-02 18:16:36,887 - INFO - 127.0.0.1 - - [02/Aug/2025 18:16:36] "POST /extract-topics HTTP/1.1" 200 -
+2025-08-02 18:16:36,891 - INFO - Incoming request: POST /generate-questions
+2025-08-02 18:16:38,112 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-02 18:16:39,243 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-02 18:16:40,304 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-02 18:16:41,555 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-02 18:16:42,612 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-02 18:16:43,554 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-02 18:16:44,519 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-02 18:16:45,561 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-02 18:16:46,723 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-02 18:16:47,670 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-02 18:16:47,671 - INFO - Response status: 200
+2025-08-02 18:16:47,672 - INFO - 127.0.0.1 - - [02/Aug/2025 18:16:47] "POST /generate-questions HTTP/1.1" 200 -
+2025-08-02 18:20:58,701 - INFO - Incoming request: GET /
+2025-08-02 18:20:58,704 - INFO - Response status: 404
+2025-08-02 18:20:58,704 - INFO - 127.0.0.1 - - [02/Aug/2025 18:20:58] "[33mGET / HTTP/1.1[0m" 404 -
+2025-08-02 18:23:42,831 - INFO - Incoming request: GET /
+2025-08-02 18:23:42,833 - INFO - Response status: 404
+2025-08-02 18:23:42,834 - INFO - 127.0.0.1 - - [02/Aug/2025 18:23:42] "[33mGET / HTTP/1.1[0m" 404 -
+2025-08-02 19:19:40,857 - INFO - Groq client initialized successfully
+2025-08-02 19:19:40,861 - INFO - Use pytorch device_name: cpu
+2025-08-02 19:19:40,861 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-02 19:19:46,065 - INFO - KeyBERT model loaded successfully
+2025-08-02 19:19:46,079 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8000
+ * Running on http://172.16.162.237:8000
+2025-08-02 19:19:46,080 - INFO - [33mPress CTRL+C to quit[0m
+2025-08-02 19:19:46,092 - INFO -  * Restarting with watchdog (windowsapi)
+2025-08-02 19:19:53,075 - INFO - Groq client initialized successfully
+2025-08-02 19:19:53,078 - INFO - Use pytorch device_name: cpu
+2025-08-02 19:19:53,079 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-02 19:19:57,721 - INFO - KeyBERT model loaded successfully
+2025-08-02 19:19:57,731 - WARNING -  * Debugger is active!
+2025-08-02 19:19:57,735 - INFO -  * Debugger PIN: 127-609-144
+2025-08-02 19:20:32,894 - INFO - Incoming request: POST /extract-topics
+2025-08-02 19:20:35,202 - INFO - Response status: 200
+2025-08-02 19:20:35,203 - INFO - 127.0.0.1 - - [02/Aug/2025 19:20:35] "POST /extract-topics HTTP/1.1" 200 -
+2025-08-02 19:20:35,210 - INFO - Incoming request: POST /generate-questions
+2025-08-02 19:20:36,403 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-02 19:20:37,909 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-02 19:20:38,944 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-02 19:20:39,881 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-02 19:20:40,793 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-02 19:20:41,958 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-02 19:20:42,934 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-02 19:20:44,163 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-02 19:20:45,088 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-02 19:20:46,324 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-02 19:20:46,328 - INFO - Response status: 200
+2025-08-02 19:20:46,330 - INFO - 127.0.0.1 - - [02/Aug/2025 19:20:46] "POST /generate-questions HTTP/1.1" 200 -
+2025-08-02 20:36:29,976 - INFO - Groq client initialized successfully
+2025-08-02 20:36:29,982 - INFO - Use pytorch device_name: cpu
+2025-08-02 20:36:29,982 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-02 20:36:37,327 - INFO - KeyBERT model loaded successfully
+2025-08-02 20:36:37,358 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8000
+ * Running on http://172.16.162.237:8000
+2025-08-02 20:36:37,358 - INFO - [33mPress CTRL+C to quit[0m
+2025-08-02 20:36:37,374 - INFO -  * Restarting with watchdog (windowsapi)
+2025-08-02 20:37:01,403 - INFO - Groq client initialized successfully
+2025-08-02 20:37:01,416 - INFO - Use pytorch device_name: cpu
+2025-08-02 20:37:01,417 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-02 20:37:10,891 - INFO - KeyBERT model loaded successfully
+2025-08-02 20:37:10,904 - WARNING -  * Debugger is active!
+2025-08-02 20:37:10,911 - INFO -  * Debugger PIN: 127-609-144
+2025-08-02 20:40:54,597 - INFO - Groq client initialized successfully
+2025-08-02 20:40:54,600 - INFO - Use pytorch device_name: cpu
+2025-08-02 20:40:54,601 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-02 20:41:01,514 - INFO - KeyBERT model loaded successfully
+2025-08-02 20:41:01,544 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8000
+ * Running on http://172.16.162.237:8000
+2025-08-02 20:41:01,545 - INFO - [33mPress CTRL+C to quit[0m
+2025-08-02 20:41:01,573 - INFO -  * Restarting with watchdog (windowsapi)
+2025-08-02 20:41:28,223 - INFO - Groq client initialized successfully
+2025-08-02 20:41:28,235 - INFO - Use pytorch device_name: cpu
+2025-08-02 20:41:28,236 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-02 20:41:38,723 - INFO - KeyBERT model loaded successfully
+2025-08-02 20:41:38,751 - WARNING -  * Debugger is active!
+2025-08-02 20:41:38,758 - INFO -  * Debugger PIN: 127-609-144
+2025-08-02 20:41:38,814 - INFO - Incoming request: POST /extract-topics
+2025-08-02 20:41:42,013 - INFO - Response status: 200
+2025-08-02 20:41:42,015 - INFO - 127.0.0.1 - - [02/Aug/2025 20:41:42] "POST /extract-topics HTTP/1.1" 200 -
+2025-08-02 20:41:42,036 - INFO - Incoming request: POST /generate-questions
+2025-08-02 20:41:43,385 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-02 20:41:44,621 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-02 20:41:45,528 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-02 20:41:46,767 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-02 20:41:47,986 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-02 20:41:49,222 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-02 20:41:50,094 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-02 20:41:51,320 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-02 20:41:52,303 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-02 20:41:53,540 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-02 20:41:53,543 - INFO - Response status: 200
+2025-08-02 20:41:53,545 - INFO - 127.0.0.1 - - [02/Aug/2025 20:41:53] "POST /generate-questions HTTP/1.1" 200 -
